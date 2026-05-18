@@ -1,2 +1,2 @@
 # meu-projeto
-Aula de Spring Boot + Angular, na Udemy
+Projeto para aula de Spring Boot + Angular, na Udemy
